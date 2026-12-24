@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Relay</title>
+<link rel="icon" href="/icon-64.png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#14113a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="login">
+ <form id="lf">
+  <img src="/logo.png" alt="" width="84" height="84">
+  <h1>Relay</h1>
+  <p>Log in. A new name creates a new account.</p>
+  <label>Username<input id="nm" autocomplete="username" required></label>
+  <label>Password<input id="pw" type="password" placeholder="6 or more characters" required></label>
+  <button class="btn">Come in</button>
+  <span id="lerr" role="alert"></span>
+ </form>
+</div>
+<div id="app" hidden>
+ <nav id="rail" aria-label="Servers"></nav>
+ <aside id="side">
+  <header id="sidehead"></header>
+  <div id="list"></div>
+  <div id="voicebox" hidden></div>
+  <div id="userbar"></div>
+ </aside>
+ <main>
+  <header id="top"></header>
+  <section id="call" hidden aria-label="Call">
+   <div id="stage"></div>
+   <div id="controls"></div>
+  </section>
+  <section id="friendsview" hidden></section>
+  <section id="chat">
+   <div id="log"></div>
+   <div id="composer">
+    <div id="replybar" hidden></div>
+    <div id="suggest" hidden></div>
+    <form id="send">
+     <input type="file" id="file" accept="image/png,image/jpeg,image/gif,image/webp" hidden>
+     <button type="button" class="ic" id="att" title="Add image"></button>
+     <textarea id="text" rows="1" maxlength="2000" aria-label="Message"></textarea>
+     <button type="button" class="ic" id="gifbtn" title="GIFs">GIF</button>
+     <button type="button" class="ic" id="emo" title="Emoji"></button>
+     <button class="ic" id="go" title="Send"></button>
+    </form>
+    <div id="typing"></div>
+   </div>
+  </section>
+ </main>
+ <aside id="members" aria-label="Members"></aside>
+ <div id="shade"></div>
+</div>
+<div id="sinks" hidden></div>
+<div id="toasts" role="status"></div>
+<div id="pop" hidden></div>
+<dialog id="dlg"></dialog>
+<script src="/icons.js"></script>
+<script src="/app.js"></script>
+<script src="/extras.js"></script>
+<script src="/call.js"></script>
+<script src="/emoji.js"></script>
+<script src="/holiday.js"></script>
+</body>
+</html>
